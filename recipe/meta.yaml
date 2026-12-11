@@ -3,7 +3,7 @@
 
 package:
   name: r-randomforest
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   url:
@@ -12,7 +12,7 @@ source:
   sha256: aad33227b648bad50412849d7e0fed00fd07f1d1d4a14fa015b4b9f939b04a11
 
 build:
-  number: 1
+  number: 2
   skip: true  # [r_base == "4.0"]
   rpaths:
     - lib/R/lib/
